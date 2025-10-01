@@ -8,4 +8,4 @@ config.resolver.platforms = ['ios', 'android', 'native', 'web'];
 // Add specific resolver for victory-native
 config.resolver.resolverMainFields = ['react-native', 'browser', 'main'];
 
-module.exports = config; 
+module.exports = config;
